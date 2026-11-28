@@ -50,7 +50,7 @@ permalink: /publications/
 
 <div style="display: flex; align-items: center; text-align: center;">
   <hr style="flex: 1; border: none; border-top: 1px solid #ccc;">
-  <span style="padding: 0 12px;">A separating line before and after I joined SJTU</span>
+  <span style="padding: 0 12px;"><b>A separating line before and after I joined SJTU</b></span>
   <hr style="flex: 1; border: none; border-top: 1px solid #ccc;">
 </div>
 
