@@ -48,11 +48,7 @@ permalink: /publications/
 <br/>
 中文解读[1](https://mp.weixin.qq.com/s/VBZBCDvb6MueG5mZ3nsBoQ)、[2](https://mp.weixin.qq.com/s/uQwmSpp664DIyY3zHJ1gbA)
 
-<hr>
-<p align="center">XXX</p>
-<hr>
-
-<div align="center">──────── XXX ────────</div>
+**—————————————————————A separating line before and after I joined SJTU——————————————————**
 
 <b>20\.</b> Yin, K.<sup>#</sup>, <b>Yao, F.<sup>#</sup></b>, Luo, N., Gao, M., Lu, X.<sup>\*</sup> and Yi, B.<sup>\*</sup>, 2026. Substantial reduction of solar photovoltaic potential in China by an extreme dust event. <i>Communications Earth & Environment</i>, 7(1), p.44. doi: [10.1038/s43247-025-03123-1](https://doi.org/10.1038/s43247-025-03123-1)
 <br/>
