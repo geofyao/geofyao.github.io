@@ -36,7 +36,7 @@ permalink: /publications/
 
 ## Peer-reviewed
 
-### After joining SJTU
+#### After joining SJTU
 
 24\. Huang, L.<sup>#\*</sup>, Liu, X.<sup>#</sup>, Kong, Z., Yarwood, G., Emery, C., Tuite, K., Wang, X., Yao, F., Chen, H., Tan, J., Wang, Y. and Li, L.<sup>\*</sup>, 2026. Emission Mitigation and Climate Warming Increase China’s Ozone Responsiveness to Soil NO$_x$ Relative to Biogenic VOCs. <i>Environmental Science & Technology</i>, 60(43), pp.30826-30837. doi: [10.1021/acs.est.6c09645](https://doi.org/10.1021/acs.est.6c09645)
 
@@ -50,7 +50,7 @@ permalink: /publications/
 <br/>
 中文解读[1](https://mp.weixin.qq.com/s/VBZBCDvb6MueG5mZ3nsBoQ)、[2](https://mp.weixin.qq.com/s/uQwmSpp664DIyY3zHJ1gbA)
 
-### Before joining SJTU
+#### Before joining SJTU
 
 <b>20\.</b> Yin, K.<sup>#</sup>, <b>Yao, F.<sup>#</sup></b>, Luo, N., Gao, M., Lu, X.<sup>\*</sup> and Yi, B.<sup>\*</sup>, 2026. Substantial reduction of solar photovoltaic potential in China by an extreme dust event. <i>Communications Earth & Environment</i>, 7(1), p.44. doi: [10.1038/s43247-025-03123-1](https://doi.org/10.1038/s43247-025-03123-1)
 <br/>
